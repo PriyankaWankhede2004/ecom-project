@@ -1,4 +1,4 @@
-# E-Commerce Website ShopStore
+# E-Commerce Website 
 
 This is a full-stack e-commerce website built using *React, **React Bootstrap, **Node.js, **MongoDB, and **React Router*.
 
